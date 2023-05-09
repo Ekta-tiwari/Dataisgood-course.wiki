@@ -33,7 +33,7 @@ Data Visualization is an important aspect of Data Science, and Tableau is a popu
 Big Data is a growing field, and Spark is a popular framework for processing large datasets. This module covers various techniques for processing big data using Spark.
 
 **Read more about this Datascience course program at** [dataisgood](https://dataisgood.com/data-science/)
-![datascience](blob:https://web.whatsapp.com/d7316560-39bd-4365-8b8f-5f08d2572db4)
+
 ## Expert Faculty and Support Staff:
 Dataisgood has a team of expert faculty from the industry who have hands-on experience in Data Science. The instructors are friendly and make tough subjects fun and playful. Additionally, the program also provides a team of mentors and subject matter experts for doubt clearing sessions. The counselors, including Nancy Bajaj, Shailesh, Swati, and Shraddha, provide guidance and support to the students throughout the program. The mentors, including Leeladhar Sir and Arpit Sir, provide one-on-one guidance and help the students with their projects. The instructors, including Arun Sir, Sumit Sir, Joe Sir, Arpit Sir, and Sanket Sir, deliver high-quality lectures and help the students understand complex concepts.
 
